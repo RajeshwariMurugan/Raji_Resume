@@ -18,7 +18,8 @@ pipeline {
             steps {
                 script {
                     def hrEmails = [
-                        'akshayakarthik1228@gmail.com'
+                        'akshayakarthik1228@gmail.com',
+                        'rajeshwarimp1830@gmail.com'
                     ]
 
                     for (email in hrEmails) {
