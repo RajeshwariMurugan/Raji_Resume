@@ -5,7 +5,7 @@ stage('Send Resume to HRs') {
             def hrEmails = [
                 'akshayakarthik1228@gmail.com',
                 'rajeshwari4009@gmail.com.com',
-                'rajeshwarimp1830@@example.com'
+                'rajeshwarimp1830@example.com'
             ]
 
             for (email in hrEmails) {
